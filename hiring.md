@@ -16,7 +16,7 @@ What's it like working on Desckit, you may ask? Well, you tell us. You decide yo
 
 Sounds good? Well, nobody said it's going to be easy, but read on if you're not easily discouraged.
 
-Application to work on Desckit consists of a short 1-3 minutes *introduction* video that will enable us to know who you are and why you want to work on Desckit, and a dedicated github repository that you created with a single feature you want to add to Desckit. Chose one feature, and only one (keep some for after we hire you!), that you want to make in Desckit, it can be as simple as you want, or as complex as you want, it's your choice. Make sure that you create the repository as soon as you decide to apply, because we will be looking at those commit times latter on.
+Application to work on Desckit consists of a short 1-3 minutes *introduction* video that will enable us to know who you are and why you want to work on Desckit, and a dedicated github repository that you created with a single feature you want to add to Desckit. Chose one feature, and only one (keep some for after we hire you!), that you want to make in Desckit, it can be as simple as you want, or as complex as you want, it's your choice. Make sure that you create the repository as soon as you decide to apply, because we will be looking at those commit times later on.
 
 You can apply by yourself or as a team, and when applying as a team you can ask to be judged both as a team and as individuals. We want to find those perfect teams that you already have, those people that you've enjoyed working with in the past, or the ones your work with now, or perhaps even those that you only dreamt you could work with?
 
