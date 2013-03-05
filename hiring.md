@@ -26,7 +26,7 @@ But hold on, we're not there just yet. In order to fund this madness, we're not 
 
 Desckit may very well be the software of the people, fully open source, and free to use, but we want to make it great, and we have a great idea how to make it not only useful, but also profitable for us and the users and creators of Desckit itself, so that it may continue to be a free software that can support it's own development and maintenance, and for that we will ask our first customers and supporters to help us shape the future of Desckit using the crowd funding platforms.
 
-Still think Desckit is great? Think you can make it greater? Think we can make something really cool and useful? make sure you submit your application ass described above before the end of Friday, April 5th, 2013.
+Still think Desckit is great? Think you can make it greater? Think we can make something really cool and useful? make sure you submit your application as described above before the end of Friday, April 5th, 2013.
 
 > The people who are crazy enough to think they can change the world are the ones who do. _Steve Jobs_
 
