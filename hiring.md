@@ -29,3 +29,7 @@ Desckit may very well be the software of the people, fully open source, and free
 Still think Desckit is great? Think you can make it greater? Think we can make something really cool and useful? make sure you submit your application ass described above before the end of Friday, April 5th, 2013.
 
 > The people who are crazy enough to think they can change the world are the ones who do. _Steve Jobs_
+
+****
+
+The above post isn't your regular hiring post, and it's not perfect either. If you're a copywriter, technical writer, or a marketing person, and think you can improve the chances of Desckit hiring great talent, and launching a great campaign, we're looking for you too! apply to eli.sklar@gmail.com
