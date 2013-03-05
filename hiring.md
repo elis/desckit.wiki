@@ -8,11 +8,11 @@ Desckit will have a full featured built in editor to easily create and modify _D
 
 Desckit is build on Web Technology and leverages the newest and most promising of technologies, including but not limited to: HTML5, CSS3, WebGL, Javascript, NodeJS, and PhantomJS. So it runs on all of your devices and OSes.
 
-Desckit is hiring **graphic designers**, **programmers**, **enthusiasts**, and overall people who enjoy (or at least want to enjoy) their work and think Desckit is the right place to be at.
+Desckit is hiring **graphic designers**, **developers**, **enthusiasts**, and overall people who enjoy (or at least want to enjoy) their work and think Desckit is the right place to be at.
 
 ***
 
-What's it like working on Desckit, you may ask? Well, you tell us. You decide your hours, you decide your own schedule, and you work on the things that you want. But unlike Yahoo!, we think that working from is an option, and online collaboration can work just as good if not better, so for the time being, you also decide on your own location, devices, and tools.
+What's it like working on Desckit, you may ask? Well, you tell us. You decide your hours, you decide your own schedule, and you work on the things that you want. But unlike Yahoo!, we think that working from home is an option, and online collaboration can work just as good if not better, so for the time being, you also decide on your own location, devices, and tools.
 
 Sounds good? Well, nobody said it's going to be easy, but read on if you're not easily discouraged.
 
