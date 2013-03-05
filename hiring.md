@@ -6,7 +6,7 @@ Desckit is a simple product that brings the rendering capabilities of a modern b
 
 Desckit will have a full featured built in editor to easily create and modify _Descks_ and _Descklets_, each of which users could download, modify, create, and submit to a public (or private) repository, with built in tools right inside Desckit to allow users to browse, view, discuss, and edit descks and descklets.
 
-Desckit is build on the Web Technology and leverages the newest and most promising of technologies, including but not limited to: HTML5, CSS3, WebGL, Javascript, NodeJS, and PhantomJS, and it runs on all of your devices and OSes.
+Desckit is build on Web Technology and leverages the newest and most promising of technologies, including but not limited to: HTML5, CSS3, WebGL, Javascript, NodeJS, and PhantomJS, and it runs on all of your devices and OSes.
 
 Desckit is hiring **graphic designers**, **programmers**, **enthusiasts**, and overall people who enjoy (or at least want to enjoy) their work and think Desckit is the right place to be at.
 
