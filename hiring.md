@@ -20,7 +20,7 @@ Application to work on Desckit consists of a short 1-3 minutes *introduction* vi
 
 You can apply by yourself or as a team, and when applying as a team you can ask to be judged both as a team and as individuals. We want to find those perfect teams that you already have, those people that you've enjoyed working with in the past, or the ones your work with now, or perhaps even those that you only dreamt you could work with?
 
-And since Desckit is all open-source and that, your applications would be required to be open-source as well. Your video appications *don't have to be public* or open-source, they can be sent privetely to apply@desckit.com
+And since Desckit is all open-source and that, your applications would be required to be open-source as well. Your video appications *don't have to be public* or open-source, they can be sent privately to eli.sklar+apply.desckit@gmail.com
 
 But hold on, we're not there just yet. In order to fund this madness, we're not going to old-school venture capitalists who will want the entire app blasted with ads just to make a small buck, we believe that Desckit is a great tool that many people will find a great creative outlet and a useful device, that let's them easily *program* a computer and make it do and display anything we want with the easy of both a simple WYSIWYG interface and an advanced code editing built right into Desckit (or use your favorite editor the old fashioned way), but I digress and should return to subject.
 
